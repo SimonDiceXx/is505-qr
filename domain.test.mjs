@@ -13,5 +13,5 @@ test('El mismo código de entrada no puede emitirse dos veces',()=>{
 })
 
 test('Los datos de ejemplo son válidos',()=>{
-  assert.equal(validate(example),x)
+  assert.equal(validate(example),undefined)
 })
